@@ -1,0 +1,47 @@
+{
+  "teams.1": {
+    "src": "/options/team-black.webp",
+    "width": 800,
+    "height": 450
+  },
+  "teams.2": {
+    "src": "/options/team-white.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.secretAgent": {
+    "src": "/options/secret-agents.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.animodBoard.S": {
+    "src": "/options/board-s.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.animodBoard.D": {
+    "src": "/options/board-d.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.humanBoard.U": {
+    "src": "/options/board-u.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.humanBoard.O": {
+    "src": "/options/board-o.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.robotBoard.N": {
+    "src": "/options/board-n.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.robotBoard.P": {
+    "src": "/options/board-p.webp",
+    "width": 800,
+    "height": 450
+  }
+}
