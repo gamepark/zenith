@@ -1,7 +1,7 @@
 /** @jsxImportSource @emotion/react */
 import { usePlayerId, useRules } from '@gamepark/react-game'
 import { MaterialRules } from '@gamepark/rules-api'
-import { EndGameHelper } from '@gamepark/zenith'
+import { EndGameHelper } from '@gamepark/zenith/rules/helper/EndGameHelper'
 import { PlayerId } from '@gamepark/zenith/PlayerId'
 import { PlayerHelper } from '@gamepark/zenith/rules/helper/PlayerHelper'
 import { Trans, useTranslation } from 'react-i18next'
